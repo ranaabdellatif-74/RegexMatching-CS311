@@ -1,0 +1,20 @@
+Regex: 01*0
+'00' Accepted
+'010' Accepted
+'0110' Accepted
+'101' Rejected
+'' Rejected
+Regex: (ab|a)*aba
+'abaaba' Accepted
+'aba' Accepted
+'ab' Rejected
+'' Rejected
+test_empty_alternatives (test_matcher.TestMatcher.test_empty_alternatives) ... ok
+test_epsilon (test_matcher.TestMatcher.test_epsilon) ... ok
+test_exhaustive (test_matcher.TestMatcher.test_exhaustive) ... ok
+
+----------------------------------------------------------------------
+Ran 3 tests in 0.002s
+
+OK
+381 comparisons passed
